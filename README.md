@@ -4,15 +4,15 @@
 
 I build and maintain Odoo solutions used every day by real businesses: custom modules, Brazilian fiscal localization (NF-e, CT-e and the IBS/CBS tax reform), REST APIs, integrations with other systems and RPA. Lately I've been connecting ERPs to AI agents through the **Model Context Protocol (MCP)**.
 
-<!-- Uncomment when odoo-mcp-server is public
-## Featured project
+## Projects
 
 | Project | What it does | Stack |
 |---|---|---|
 | [**odoo-mcp-server**](https://github.com/gustavo-crtl/odoo-mcp-server) | Lets Claude, or any MCP-compatible AI, query and operate Odoo in plain language, with read-only mode, model policy and audit log | Python · Odoo · MCP · Docker |
+| [**odoo-traceback-doctor**](https://github.com/gustavo-crtl/odoo-traceback-doctor) | Paste an Odoo traceback, get the culprit module, model and method, the probable cause and a fix by inheritance, without touching the original code | Python · Odoo · MCP · AST |
+| [**asset-analyst-skills**](https://github.com/gustavo-crtl/asset-analyst-skills) | Claude Code plugin that analyzes B3 stocks, Brazilian REITs (FIIs), ETFs, BDRs, US stocks and crypto with real data and cited sources. Educational, no buy or sell calls | Python · Claude Code |
 
-**Coming next:** an AI agent that diagnoses Odoo bugs, an IBS/CBS tax reform assistant for Odoo and a smart NF-e/CT-e reader.
--->
+**Coming next:** an IBS/CBS tax reform assistant for Odoo and a smart NF-e/CT-e reader.
 
 ## Tech stack
 
