@@ -4,6 +4,8 @@
 
 I build and maintain Odoo solutions used every day by real businesses: custom modules, Brazilian fiscal localization (NF-e, CT-e and the IBS/CBS tax reform), REST APIs, integrations with other systems and RPA. Lately I've been connecting ERPs to AI agents through the **Model Context Protocol (MCP)**.
 
+I write about what I build at **[gustavojuvencio.com](https://gustavojuvencio.com)**.
+
 ## Projects
 
 | Project | What it does | Stack |
@@ -33,10 +35,11 @@ I build and maintain Odoo solutions used every day by real businesses: custom mo
 
 ## Contact
 
+[![Blog](https://img.shields.io/badge/Blog-gustavojuvencio.com-0077B6?style=for-the-badge)](https://gustavojuvencio.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/gustavojuvencio/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_gustavojuvencio/)
 
-> **PT-BR:** Desenvolvedor Odoo e Python em São Paulo. Aberto a projetos freelance em Odoo, integrações e sites institucionais. Fale comigo pelo LinkedIn.
+> **PT-BR:** Desenvolvedor Odoo e Python em São Paulo. Aberto a projetos freelance em Odoo, integrações e sites institucionais. Escrevo sobre o que eu construo em [gustavojuvencio.com](https://gustavojuvencio.com). Fale comigo pelo LinkedIn.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gustavo-crtl/gustavo-crtl/output/github-snake-dark.svg" />
