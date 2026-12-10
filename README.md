@@ -14,7 +14,7 @@ I write about what I build at **[gustavojuvencio.com](https://gustavojuvencio.co
 | [**odoo-traceback-doctor**](https://github.com/gustavo-crtl/odoo-traceback-doctor) | Paste an Odoo traceback, get the culprit module, model and method, the probable cause and a fix by inheritance, without touching the original code | Python · Odoo · MCP · AST |
 | [**asset-analyst-skills**](https://github.com/gustavo-crtl/asset-analyst-skills) | Claude Code plugin that analyzes B3 stocks, Brazilian REITs (FIIs), ETFs, BDRs, US stocks and crypto with real data and cited sources. Educational, no buy or sell calls | Python · Claude Code |
 
-**Coming next:** an IBS/CBS tax reform assistant for Odoo and a smart NF-e/CT-e reader.
+**Coming next:** Hub OS, an AI-agnostic second brain (plain folders + Notion) that works with Claude, Codex, Gemini and Copilot, and an active-study toolkit with cited sources and spaced repetition.
 
 ## Tech stack
 
