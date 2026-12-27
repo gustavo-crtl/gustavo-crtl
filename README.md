@@ -4,23 +4,6 @@
 
 **Open to freelance work** in Odoo, integrations and business websites: [message me on LinkedIn](https://www.linkedin.com/in/gustavojuvencio/).
 
-## Odoo + AI
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/gustavo-crtl/odoo-mcp-server"><img src="assets/odoo-mcp-server.svg" alt="Animation: a call from Claude passes the shield and reaches Odoo; a call to the users model is blocked" width="100%"></a>
-      <br><b><a href="https://github.com/gustavo-crtl/odoo-mcp-server">odoo-mcp-server</a></b>
-      <br>Ask Claude about your Odoo data in plain language. Read-only by default, with a model policy and an audit log.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/gustavo-crtl/odoo-traceback-doctor"><img src="assets/odoo-traceback-doctor.svg" alt="Animation: a traceback scrolls, the error line turns red and becomes the green fix" width="100%"></a>
-      <br><b><a href="https://github.com/gustavo-crtl/odoo-traceback-doctor">odoo-traceback-doctor</a></b>
-      <br>Paste an Odoo traceback, get the module and line at fault, and a fix that leaves the original code untouched.
-    </td>
-  </tr>
-</table>
-
 ## Claude Code plugins
 
 <table>
@@ -55,6 +38,23 @@ The first three form [a series](https://gustavojuvencio.com/en/series/) and inst
 ```text
 /plugin marketplace add gustavo-crtl/claude-plugins
 ```
+
+## Odoo + AI
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gustavo-crtl/odoo-mcp-server"><img src="assets/odoo-mcp-server.svg" alt="Animation: a call from Claude passes the shield and reaches Odoo; a call to the users model is blocked" width="100%"></a>
+      <br><b><a href="https://github.com/gustavo-crtl/odoo-mcp-server">odoo-mcp-server</a></b>
+      <br>Ask Claude about your Odoo data in plain language. Read-only by default, with a model policy and an audit log.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gustavo-crtl/odoo-traceback-doctor"><img src="assets/odoo-traceback-doctor.svg" alt="Animation: a traceback scrolls, the error line turns red and becomes the green fix" width="100%"></a>
+      <br><b><a href="https://github.com/gustavo-crtl/odoo-traceback-doctor">odoo-traceback-doctor</a></b>
+      <br>Paste an Odoo traceback, get the module and line at fault, and a fix that leaves the original code untouched.
+    </td>
+  </tr>
+</table>
 
 ## Latest posts
 
