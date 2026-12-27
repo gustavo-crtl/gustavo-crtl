@@ -1,21 +1,70 @@
 # Hi, I'm Gustavo Juvêncio
 
-**Odoo & Python Developer** · Integrations, REST APIs and AI-powered automation · São Paulo, Brazil
+**I build Odoo solutions and connect ERPs to AI.** I've worked with Odoo and Python since 2021: custom modules, Brazilian tax rules (NF-e, CT-e and the IBS/CBS reform), REST APIs and SAP automation. My open source work starts with [odoo-mcp-server](https://github.com/gustavo-crtl/odoo-mcp-server), which lets Claude query an ERP within limits you set.
 
-I build and maintain Odoo solutions used every day by real businesses: custom modules, Brazilian fiscal localization (NF-e, CT-e and the IBS/CBS tax reform), REST APIs, integrations with other systems and RPA. Lately I've been connecting ERPs to AI agents through the **Model Context Protocol (MCP)**.
+**Open to freelance work** in Odoo, integrations and business websites: [message me on LinkedIn](https://www.linkedin.com/in/gustavojuvencio/).
 
-I write about what I build at **[gustavojuvencio.com](https://gustavojuvencio.com)**.
+## Odoo + AI
 
-## Projects
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gustavo-crtl/odoo-mcp-server"><img src="assets/odoo-mcp-server.svg" alt="Animation: a call from Claude passes the shield and reaches Odoo; a call to the users model is blocked" width="100%"></a>
+      <br><b><a href="https://github.com/gustavo-crtl/odoo-mcp-server">odoo-mcp-server</a></b>
+      <br>Ask Claude about your Odoo data in plain language. Read-only by default, with a model policy and an audit log.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gustavo-crtl/odoo-traceback-doctor"><img src="assets/odoo-traceback-doctor.svg" alt="Animation: a traceback scrolls, the error line turns red and becomes the green fix" width="100%"></a>
+      <br><b><a href="https://github.com/gustavo-crtl/odoo-traceback-doctor">odoo-traceback-doctor</a></b>
+      <br>Paste an Odoo traceback, get the module and line at fault, and a fix that leaves the original code untouched.
+    </td>
+  </tr>
+</table>
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**odoo-mcp-server**](https://github.com/gustavo-crtl/odoo-mcp-server) | Lets Claude, or any MCP-compatible AI, query and operate Odoo in plain language, with read-only mode, model policy and audit log | Python · Odoo · MCP · Docker |
-| [**odoo-traceback-doctor**](https://github.com/gustavo-crtl/odoo-traceback-doctor) | Paste an Odoo traceback, get the culprit module, model and method, the probable cause and a fix by inheritance, without touching the original code | Python · Odoo · MCP · AST |
-| [**asset-analyst-skills**](https://github.com/gustavo-crtl/asset-analyst-skills) | Claude Code plugin that analyzes B3 stocks, Brazilian REITs (FIIs), ETFs, BDRs, US stocks and crypto with real data and cited sources. Educational, no buy or sell calls | Python · Claude Code |
-| [**claude-app-safety**](https://github.com/gustavo-crtl/claude-app-safety) | Claude Code plugin that reads your app's code and flags 14 silent security flaws (API key in the browser, open Supabase or Firebase, unsigned webhooks), with file, line and fix | Node.js · Claude Code |
+## Claude Code plugins
 
-**Coming next:** Hub OS, an AI-agnostic second brain (plain folders + Notion) that works with Claude, Codex, Gemini and Copilot, and an active-study toolkit with cited sources and spaced repetition.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gustavo-crtl/claude-site-builder"><img src="assets/claude-site-builder.svg" alt="Animation: a site assembles piece by piece, each piece with its tool and cost" width="100%"></a>
+      <br><b><a href="https://github.com/gustavo-crtl/claude-site-builder">claude-site-builder</a></b>
+      <br>Before you build: which tools to use, what they cost per month and the steps to launch.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gustavo-crtl/claude-dev-explained"><img src="assets/claude-dev-explained.svg" alt="Animation: a scan passes over the code, explains the API line and flags the missing rate limit" width="100%"></a>
+      <br><b><a href="https://github.com/gustavo-crtl/claude-dev-explained">claude-dev-explained</a></b>
+      <br>While you build: 21 development words explained with the files of your own project.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gustavo-crtl/claude-app-safety"><img src="assets/claude-app-safety.svg" alt="Animation: a security checklist with two flaws exposed and two protected, with file and line" width="100%"></a>
+      <br><b><a href="https://github.com/gustavo-crtl/claude-app-safety">claude-app-safety</a></b>
+      <br>Before you launch: 20 security checks and 7 Brazilian legal checks, each with file, line and fix.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gustavo-crtl/asset-analyst-skills"><img src="assets/asset-analyst-skills.svg" alt="Animation: a line chart drawing itself, with its data sources marked" width="100%"></a>
+      <br><b><a href="https://github.com/gustavo-crtl/asset-analyst-skills">asset-analyst-skills</a></b>
+      <br>Stocks, Brazilian REITs, ETFs and crypto from real market data, with sources. Never says buy or sell.
+    </td>
+  </tr>
+</table>
+
+The first three form [a series](https://gustavojuvencio.com/en/series/) and install from [one list](https://github.com/gustavo-crtl/claude-plugins):
+
+```text
+/plugin marketplace add gustavo-crtl/claude-plugins
+```
+
+## Latest posts
+
+<!-- posts:start -->
+- [Build your site alone: the plan, from Pix to the legal side](https://gustavojuvencio.com/en/blog/site-builder-plan-to-build-your-site-alone/) · 2026-12-14
+- [21 words every beginner building with AI must know](https://gustavojuvencio.com/en/blog/dev-explained-21-coding-words-for-beginners/) · 2026-12-14
+- [20 security flaws that AI-built apps hide](https://gustavojuvencio.com/en/blog/app-safety-security-flaws-in-ai-built-apps/) · 2026-12-12
+<!-- posts:end -->
+
+[All posts](https://gustavojuvencio.com/en/blog/)
 
 ## Tech stack
 
