@@ -1,6 +1,6 @@
 # Hi, I'm Gustavo Juvêncio
 
-**I build Odoo solutions and connect ERPs to AI.** I've worked with Odoo and Python since 2021: custom modules, Brazilian tax rules (NF-e, CT-e and the IBS/CBS reform), REST APIs and SAP automation. My open source work starts with [odoo-mcp-server](https://github.com/gustavo-crtl/odoo-mcp-server), which lets Claude query an ERP within limits you set.
+**I build Claude Code plugins and connect ERPs to AI.** My open source tools help people plan, understand and check apps built with AI. I've also worked with Odoo and Python since 2021: custom modules, Brazilian tax rules (NF-e, CT-e and the IBS/CBS reform), REST APIs and SAP automation.
 
 **Open to freelance work** in Odoo, integrations and business websites: [message me on LinkedIn](https://www.linkedin.com/in/gustavojuvencio/).
 
