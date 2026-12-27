@@ -39,6 +39,21 @@ The first three form [a series](https://gustavojuvencio.com/en/series/) and inst
 /plugin marketplace add gustavo-crtl/claude-plugins
 ```
 
+## Your week, organized by AI
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gustavo-crtl/hub-os"><img src="assets/hub-os.svg" alt="Animation: a weekly review turns overdue tasks, a stalled project and inbox items into 3 priorities" width="100%"></a>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/gustavo-crtl/hub-os">hub-os</a></b>
+      <br>Plain folders, one instruction file and 4 skills. Your AI captures ideas, triages the inbox, plans projects and runs your weekly review.
+      <br><br>Tested in Claude Code, Codex CLI and Copilot CLI, on Windows. Notion is optional, with a <a href="https://silent-numeric-5d1.notion.site/Hub-OS-4433b74b380981ea8331d08b4cd37b90">free template</a>.
+    </td>
+  </tr>
+</table>
+
 ## Odoo + AI
 
 <table>
@@ -59,9 +74,9 @@ The first three form [a series](https://gustavojuvencio.com/en/series/) and inst
 ## Latest posts
 
 <!-- posts:start -->
+- [How to organize your week with AI, in plain folders and Notion](https://gustavojuvencio.com/en/blog/hub-os-organize-your-week-with-ai/) · 2026-12-27
 - [Build your site alone: the plan, from Pix to the legal side](https://gustavojuvencio.com/en/blog/site-builder-plan-to-build-your-site-alone/) · 2026-12-14
 - [21 words every beginner building with AI must know](https://gustavojuvencio.com/en/blog/dev-explained-21-coding-words-for-beginners/) · 2026-12-14
-- [20 security flaws that AI-built apps hide](https://gustavojuvencio.com/en/blog/app-safety-security-flaws-in-ai-built-apps/) · 2026-12-12
 <!-- posts:end -->
 
 [All posts](https://gustavojuvencio.com/en/blog/)
