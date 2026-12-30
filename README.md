@@ -23,7 +23,7 @@
     <td width="50%" valign="top">
       <a href="https://github.com/gustavo-crtl/claude-app-safety"><img src="assets/claude-app-safety.svg" alt="Animation: a security checklist with two flaws exposed and two protected, with file and line" width="100%"></a>
       <br><b><a href="https://github.com/gustavo-crtl/claude-app-safety">claude-app-safety</a></b>
-      <br>Before you launch: 20 security checks and 7 Brazilian legal checks, each with file, line and fix.
+      <br>Before you launch: 23 security checks and 7 Brazilian legal checks, each with file, line and fix.
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/gustavo-crtl/asset-analyst-skills"><img src="assets/asset-analyst-skills.svg" alt="Animation: a line chart drawing itself, with its data sources marked" width="100%"></a>
@@ -50,6 +50,21 @@ The first three form [a series](https://gustavojuvencio.com/en/series/) and inst
       <b><a href="https://github.com/gustavo-crtl/hub-os">hub-os</a></b>
       <br>Plain folders, one instruction file and 4 skills. Your AI captures ideas, triages the inbox, plans projects and runs your weekly review.
       <br><br>Tested in Claude Code, Codex CLI and Copilot CLI, on Windows. Notion is optional, with a <a href="https://silent-numeric-5d1.notion.site/Hub-OS-4433b74b380981ea8331d08b4cd37b90">free template</a>.
+    </td>
+  </tr>
+</table>
+
+## Blog updates with n8n
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gustavo-crtl/n8n-claude-blog-pipeline"><img src="assets/n8n-claude-blog-pipeline.svg" alt="Animation: Claude writes, Claude checks, you approve and n8n opens the pull request" width="100%"></a>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/gustavo-crtl/n8n-claude-blog-pipeline">n8n-claude-blog-pipeline</a></b>
+      <br>An n8n workflow where Claude Code updates blog posts and checks the facts. You approve on a page, it runs the tests and opens a pull request. The merge stays yours.
+      <br><br>An example to study and adapt, tested on one Astro blog. <a href="https://gustavojuvencio.com/en/blog/n8n-claude-code-update-blog-with-ai/">Read the post</a>.
     </td>
   </tr>
 </table>
@@ -86,7 +101,7 @@ The first three form [a series](https://gustavojuvencio.com/en/series/) and inst
 | Area | Tools |
 |---|---|
 | **Backend & ERP** | ![Odoo](https://img.shields.io/badge/Odoo-714B67?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge) ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge) |
-| **Integrations & automation** | ![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white) ![RPA](https://img.shields.io/badge/RPA-555555?style=for-the-badge) ![XML](https://img.shields.io/badge/XML-005FAD?style=for-the-badge) |
+| **Integrations & automation** | ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white) ![RPA](https://img.shields.io/badge/RPA-555555?style=for-the-badge) ![XML](https://img.shields.io/badge/XML-005FAD?style=for-the-badge) |
 | **AI** | ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white) |
 | **Frontend & web** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) |
 | **Design** | ![Framer](https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white) |
