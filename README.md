@@ -89,9 +89,9 @@ The first three form [a series](https://gustavojuvencio.com/en/series/) and inst
 ## Latest posts
 
 <!-- posts:start -->
+- [n8n and Claude Code: how I update my blog with AI, not blindly](https://gustavojuvencio.com/en/blog/n8n-claude-code-update-blog-with-ai/) · 2026-12-30
 - [How to organize your week with AI, in plain folders and Notion](https://gustavojuvencio.com/en/blog/hub-os-organize-your-week-with-ai/) · 2026-12-27
 - [Build your site alone: the plan, from Pix to the legal side](https://gustavojuvencio.com/en/blog/site-builder-plan-to-build-your-site-alone/) · 2026-12-14
-- [21 words every beginner building with AI must know](https://gustavojuvencio.com/en/blog/dev-explained-21-coding-words-for-beginners/) · 2026-12-14
 <!-- posts:end -->
 
 [All posts](https://gustavojuvencio.com/en/blog/)
